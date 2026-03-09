@@ -1,0 +1,31 @@
+# ====================================
+# 锻造系统配置（词条重洗）
+# ====================================
+
+# 锻造材料基数（绿宝石）
+base-cost: 200
+
+# 锁定词条消耗倍率
+# 总消耗 = base-cost + (锁定数 × base-cost × lock-multiplier)
+lock-multiplier: 3.0
+
+# 最大锁定词条数
+max-locks: 2
+
+# 锻造词条对应的 random node ID 列表
+# 这些 node 必须在物品的 random.nodes 中定义
+forge-nodes:
+  - forge_atk_bonus
+  - forge_crit_bonus
+  - forge_lifesteal_bonus
+
+# 词条显示标签
+node-labels:
+  forge_atk_bonus: "§d锻造攻击"
+  forge_crit_bonus: "§d锻造暴击"
+  forge_lifesteal_bonus: "§d锻造吸血"
+
+# 锻造音效
+sound:
+  success: "block.anvil.use"
+  fail: "entity.villager.no"

@@ -1,0 +1,50 @@
+# ====================================
+# 强化系统配置
+# ====================================
+
+# 最大强化等级
+max-level: 15
+
+# 强化材料基数（绿宝石）
+base-cost: 100
+
+# 成功率 (%)
+base-rate: 95.0
+
+# 每级递减率 (%)
+# 实际成功率 = base-rate - (当前等级 × rate-decay)
+# 例: +10 → 95 - 10×5 = 45%
+rate-decay: 5.0
+
+# 失败处理
+fail:
+  # 是否降级
+  degrade: true
+  # 降级数
+  degrade-level: 1
+  # 是否销毁（高等级时）
+  destroy: false
+  # 销毁阈值（>= 此等级时失败可能销毁）
+  destroy-threshold: 12
+
+# 祝福石（提高成功率）
+blessing-stone:
+  enabled: true
+  item: LAPIS_LAZULI
+  rate-bonus: 10.0    # 额外+10%成功率
+
+# 保护石（失败不降级不销毁）
+protect-stone:
+  item: DIAMOND
+  amount: 1
+
+# 强化属性加成系数
+# 强化加成 = 等级 × bonus-per-level
+bonus-per-level: 3.5
+
+# 强化音效
+sound:
+  success: "entity.player.levelup"
+  fail: "entity.villager.no"
+  degrade: "entity.villager.hurt"
+  destroy: "entity.item.break"

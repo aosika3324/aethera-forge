@@ -1,0 +1,21 @@
+# ====================================
+# 鉴定系统配置
+# ====================================
+
+# 鉴定消耗
+cost:
+  item: EMERALD       # 消耗材质
+  amount: 1            # 消耗数量
+
+# 鉴定词条数
+affix-count: 2
+
+# 鉴定对应的 random node ID 列表
+# 这些 node 必须在物品的 random.nodes 中定义
+affix-nodes:
+  - identify_affix
+
+# 鉴定音效
+sound:
+  success: "entity.player.levelup"
+  fail: "entity.villager.no"

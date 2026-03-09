@@ -1,0 +1,16 @@
+# ====================================
+# AetheraForge 主配置
+# ====================================
+
+# 调试模式
+debug: false
+
+# 语言
+lang: zh_CN
+
+# 数据库（如果需要记录强化日志）
+database:
+  enabled: false
+  type: SQLITE
+  sqlite:
+    file: "forge_log.db"
